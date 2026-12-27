@@ -25,16 +25,26 @@ The role also included Snapchat operations as part of the event's digital activi
 - Handled Snapchat-related operations during the festival.
 - Supported the event's Snapchat activity as part of its on-site digital operations.
 
-*The description intentionally stays at the level of responsibilities confirmed for this project. Add further detail about the Snapchat workflow only if it accurately reflects the work performed.*
-
 ## Scope & Highlights
 
 | Area | Contribution |
 |---|---|
-| Main Stage 1 | Advertising screen operations |
-| Main Stage 2 | Advertising screen operations |
+| Main Stage East | Advertising screen operations |
+| Main Stage West | Advertising screen operations |
 | Festival duration | 3 days |
 | Digital operations | Snapchat operations |
+
+## Project Gallery
+
+Photographs of the two main stages during the festival.
+
+### Main Stage East
+
+![Lollapalooza 2025 — Main Stage East](assets/main-stage-east.webp)
+
+### Main Stage West
+
+![Lollapalooza 2025 — Main Stage West](assets/main-stage-west.webp)
 
 ## Skills Demonstrated
 
@@ -44,22 +54,6 @@ The role also included Snapchat operations as part of the event's digital activi
 - On-site technical coordination
 - Social media operations
 - Working in a live, time-sensitive environment
-
-## Project Gallery
-
-Add approved photographs or screenshots to the `assets/` directory and reference them here.
-
-Suggested material:
-- A wide photograph showing the first main stage screens
-- A wide photograph showing the second main stage screens
-- A behind-the-scenes photograph of the screen operation setup, if available and approved
-- An image illustrating the Snapchat activity, if available and approved
-
-Example:
-
-```md
-![Main stage advertising screens](assets/main-stage-1.jpg)
-```
 
 ## Portfolio Summary
 
