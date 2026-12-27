@@ -1,68 +1,57 @@
-# Lollapalooza 2025 — Live Event & Digital Operations
+# Lollapalooza Paris 2025
+## Main Stage Advertising & Digital Operations
 
-**Project:** Lollapalooza 2025  
-**Role:** Live Event Screen & Snapchat Operations  
+**Event:** Lollapalooza Paris 2025  
+**Operational scope:** Main Stage East · Main Stage West · Snapchat  
 **Duration:** 3 days  
 **Contributor:** Mostafa GUELLIL
 
-## Overview
+---
 
-Contributed to live event operations at Lollapalooza 2025, taking responsibility for advertising content displayed on the screens at both main stages throughout the three-day festival.
+## Project Overview
 
-The role also included Snapchat operations as part of the event's digital activity. This project brought together on-site screen operations, advertising playback, and social-platform support in a live festival environment.
+Live event operations for Lollapalooza Paris 2025, covering advertising content displayed on the LED screens across both main stages and Snapchat-related event operations throughout the three-day festival.
 
-## Responsibilities
+The work took place in a live festival environment, where stage-screen content had to remain coordinated with the ongoing event programme and audience experience.
 
-### 1. Main-stage advertising screens
-
-- Took responsibility for advertising display operations across both main stages.
-- Managed the display of advertising content throughout all three days of the festival.
-- Monitored screen content during live event operations.
-- Helped maintain continuity of advertising playback across the two stage screens.
-
-### 2. Snapchat operations
-
-- Handled Snapchat-related operations during the festival.
-- Supported the event's Snapchat activity as part of its on-site digital operations.
-
-## Scope & Highlights
-
-| Area | Contribution |
-|---|---|
-| Main Stage East | Advertising screen operations |
-| Main Stage West | Advertising screen operations |
-| Festival duration | 3 days |
-| Digital operations | Snapchat operations |
-
-## Project Gallery
-
-Photographs of the two main stages during the festival.
+## Operational Scope
 
 ### Main Stage East
 
-![Lollapalooza 2025 — Main Stage East](assets/main-stage-east.webp)
+Advertising display operations for the East stage, including the playback and monitoring of advertising content throughout the festival.
+
+![Lollapalooza Paris 2025 — Main Stage East](assets/main-stage-east.webp)
 
 ### Main Stage West
 
-![Lollapalooza 2025 — Main Stage West](assets/main-stage-west.webp)
+Advertising display operations for the West stage, covering advertising content displayed on the stage screens during the three days.
 
-## Skills Demonstrated
+![Lollapalooza Paris 2025 — Main Stage West](assets/main-stage-west.webp)
 
-- Live event operations
-- Digital signage and LED screen content operations
-- Advertising playback coordination
-- On-site technical coordination
-- Social media operations
-- Working in a live, time-sensitive environment
+### Snapchat Operations
 
-## Portfolio Summary
+Alongside the stage-screen responsibilities, the assignment included Snapchat operations as part of the festival's digital activity.
 
-Responsible for advertising display operations across both main-stage screens at Lollapalooza 2025 for the full three-day festival, alongside Snapchat operations.
+## Responsibilities
 
-## Credits & Media
+- Managed advertising display operations across both main stages.
+- Oversaw advertising content playback during the three-day event.
+- Monitored screen content during live festival operations.
+- Supported continuity of advertising display across the East and West stages.
+- Carried out Snapchat-related operations during the festival.
 
-This repository is an independent portfolio case study describing my contribution to the event. Lollapalooza and any related event marks belong to their respective owners. Only publish photographs, screenshots, logos, or other materials that you own or have permission to share.
+## Project at a Glance
+
+| Item | Details |
+|---|---|
+| Event | Lollapalooza Paris 2025 |
+| Main stage coverage | East and West |
+| Screen operations | Advertising content display and monitoring |
+| Digital operations | Snapchat |
+| Duration | 3 days |
+| Contributor | Mostafa GUELLIL |
 
 ---
 
-**Author:** Mostafa GUELLIL
+**Lollapalooza Paris 2025 — Live Event Operations**  
+Main Stage East · Main Stage West · Snapchat
